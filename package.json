@@ -15,7 +15,7 @@
     "book":  "zenn new:book"
   },
   "devDependencies": {
-    "textlint": "^13.4.1",
+    "textlint": "^16.1.4",
     "zenn-cli": "^0.1.150"
   }
 }
